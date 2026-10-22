@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceback-cli"
+version = "0.1.0"
+description = "Deterministic regression testing for web applications"
+
+[project.scripts]
+traceback = "traceback_cli.cli:main"
